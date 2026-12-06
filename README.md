@@ -6,6 +6,8 @@ Its flagship is **Compare**: a Word-vs-Word, Text or PDF redline that categorise
 
 **Source-available, view only — not open source.** All rights reserved. See [`LICENSE`](LICENSE) before doing anything other than reading.
 
+**Try Compare in your browser: <https://vaibkoder.github.io/mutatis/>** — the single-file web build, without AI chat. The page has no network access once loaded, and your documents are read in the browser and never uploaded. You can also save the page and open it offline.
+
 ![Mutatis comparing two versions of a UK government services contract: each change is marked inline and counted by category](docs/screenshots/compare-redline.png)
 
 ## Screenshots
