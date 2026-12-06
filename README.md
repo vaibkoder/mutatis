@@ -6,6 +6,19 @@ Its flagship is **Compare**: a Word-vs-Word, Text or PDF redline that categorise
 
 **Source-available, view only — not open source.** All rights reserved. See [`LICENSE`](LICENSE) before doing anything other than reading.
 
+![Mutatis comparing two versions of a UK government services contract: each change is marked inline and counted by category](docs/screenshots/compare-redline.png)
+
+## Screenshots
+
+The examples below compare two drafts of a fictional UK central-government contract for cloud hosting services.
+
+| | |
+|---|---|
+| ![Liability, insurance and termination clauses: changed figures, a deleted sub-clause, and cross-references updated after the clauses were renumbered](docs/screenshots/compare-renumbering.png) | ![The Structure panel lists every clause, definition and schedule of the revised document beside the redline](docs/screenshots/compare-structure.png) |
+| **Renumbering.** Adding a new clause 4 moves every later clause down one number. Mutatis sums up the resulting cross-reference changes as one renumbering cascade, and still marks each of them in the redline. | **Structure.** An outline of the clauses, definitions and schedules in either version, which you can copy or export as `.md` or `.json`. |
+| ![The same redline in dark mode](docs/screenshots/compare-dark.png) | |
+| **Dark mode.** Light, dark, or follow the system setting. | |
+
 ## Three ways to run it
 
 All three use the same comparison engine (`src/`), which reads both documents and produces the redline on your own computer.
